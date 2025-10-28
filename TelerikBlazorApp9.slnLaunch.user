@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "TelerikBlazorApp9\\TelerikBlazorApp9.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "COPSBillingWebAPI\\COPSBillingWebAPI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
